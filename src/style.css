@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+#home {
+    background: rgba(30, 30, 30, 0.954);
+    padding: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 1px solid white;
+}
+
+nav>h1 {
+    font-weight: 400;
+    color: white;
+}
+
+nav>button {
+    background-color: rgb(108, 108, 225);
+    border: none;
+    border-radius: 3px;
+    padding: 6px;
+    color: white;
+}
+
+.emp_container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 100px;
+    padding-left: 60px;
+    padding-top: 40px;
+}
+
+#emp_card {
+    border: 1px white solid;
+    border-radius: 20px;
+    height: 300px;
+    width: 500px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 10px;
+    color: white;
+    font-weight: 400;
+
+}
+
+#emp_card:hover {
+    box-shadow: 0px 0px 20px rgba(62, 177, 235, 0.836);
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.03);
+}
+
+
+#emp_card>img {
+    display: flex;
+    height: 133px;
+    width: 133px;
+    justify-content: end;
+    align-items: center;
+    position: relative;
+    left: 10px;
+    border-radius: 20px;
+}
+
+#btn_emp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    left: -15px;
+    top: 20px;
+
+}
+
+#btn_emp>button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+#btn_emp button {
+    background: #007bff;
+}
+
+#btn_emp button:hover {
+    background: #86a2c0;
+    transition: all 0.3 ease;
+    transform: scale(1.07);
+}
+
+
+
+
+/* !create emp.jsx */
+#emp_form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgba(30, 30, 30, 0.954);
+    padding: 40px;
+
+}
+
+#emp_form>form {
+    border: 1px solid rgba(252, 251, 251, 0.532);
+    background: rgba(30, 30, 30, 0.8);
+    width: 35%;
+    height: 700px;
+    border-radius: 10px;
+    color: #eee;
+    transform: translateY(10px);
+}
+
+#emp_form>form:hover {
+    box-shadow: 0 0px 32px rgba(74, 208, 235, 0.215);
+    transition: all 0.6s ease;
+}
+#emp_form h3{
+    font-size: large;
+    padding: 3px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #bbb;
+    position: relative;
+    left: 15px;
+}
+
+form input[type="text"],
+form input[type="name"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="email"],
+form input[type="file"] {
+    position: relative;
+    left: 10px;
+    width: 95%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+form input:hover {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+form input:focus {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.4);
+}
+
+form input[type="submit"] {
+    width: 80%;
+    padding: 15px;
+    position: relative;
+    left: 45px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #fff;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    border: none;
+    border-radius: 10px;
+    margin-top: -20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    transform: scale(1.03);
+}
+
+#gotohome_btn {
+    position: relative;
+    bottom: 60px;
+    width: 200px;
+    padding: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 14px;
+}
+
+#gotohome_btn:hover {
+    background: linear-gradient(rgb(241, 234, 235), rgb(183, 170, 172), rgb(239, 225, 228));
+    transform: scale(1.03);
+}
+
+/* !view employee card */
+.viewemp_div{
+    background-color: rgba(0, 0, 0, 0.603);
+    filter: blur(10);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.employee_card{
+    height: 300px;
+    width: 500px;
+    border: 1px solid white;
+    border-radius: 10px;
+    position: absolute;
+}
+.employee_card:hover{
+    background-color: rgba(0, 0, 0, 0.607);
+    box-shadow: 0px 0px 20px rgb(18, 211, 222);
+    transition: all 0.4s ease;
+    transform: scale(1.02);
+}
+.employee_card >img{
+    position: relative;
+    top: 20px;
+    height: 200px;
+    width: 200px;
+    margin-left: 10px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.employee_card p{
+    position: relative;
+    left: 250px;
+    bottom: 150px;
+    color: white;
+}
+.employee_card h1{
+    position: relative;
+    left: 250px;
+    bottom: 150px;
+    color: white;
+}
+
+
